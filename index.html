@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نظام حجز تذاكر كرة القدم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="welcome">
+    <h1>⚽ نظام حجز تذاكر مباريات كرة القدم</h1>
+    <p>احجز تذكرتك بسهولة</p>
+</div>
+
+<div class="container">
+
+    <!-- قسم الحجز -->
+    <section class="booking">
+        <h2>حجز تذكرة</h2>
+
+        <input type="text" id="customerName" placeholder="اسم المشجع">
+
+        <select id="matchSelect"></select>
+
+        <button onclick="bookTicket()">حجز الآن</button>
+
+        <div id="ticketResult"></div>
+    </section>
+
+    <!-- لوحة المدير -->
+    <section class="admin">
+        <h2>لوحة المدير</h2>
+
+        <input type="text" id="team1" placeholder="الفريق الأول">
+
+        <input type="text" id="team2" placeholder="الفريق الثاني">
+
+        <input type="number" id="price" placeholder="سعر التذكرة">
+
+        <button onclick="addMatch()">إضافة مباراة</button>
+
+        <h3>المباريات الحالية</h3>
+        <ul id="matchesList"></ul>
+
+        <h3>التذاكر المحجوزة</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>رقم التذكرة</th>
+                    <th>الاسم</th>
+                    <th>المباراة</th>
+                </tr>
+            </thead>
+            <tbody id="ticketsTable"></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
